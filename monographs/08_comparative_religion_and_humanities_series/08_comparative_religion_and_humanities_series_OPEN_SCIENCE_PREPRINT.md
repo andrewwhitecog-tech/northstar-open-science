@@ -36,13 +36,13 @@ This five-part humanities working-paper series examines the evolutionary anthrop
 
 ## 3. Verified On-Disk Manuscript & Companion Artifacts
 
-| Artifact Filename | Canonical On-Disk Path | Status | File Size | SHA-256 Prefix |
+| Artifact Filename | Path in Deposit Bundle | Status | File Size | SHA-256 Prefix |
 | :--- | :--- | :---: | :---: | :---: |
-| `comprehensive_anthropological_history_of_religion.md` | `C:\Users\andre\Desktop\NORTHSTAR_COMMAND_CENTER\02_RESEARCH_DOSSIERS\comprehensive_anthropological_history_of_religion.md` | VERIFIED | `26.9 KB` | `65c06689a9bbf92b` |
-| `trans_ethnic_world_religions_comparative_study.md` | `C:\Users\andre\Desktop\NORTHSTAR_COMMAND_CENTER\02_RESEARCH_DOSSIERS\trans_ethnic_world_religions_comparative_study.md` | VERIFIED | `22.3 KB` | `3cbf585fd2d3eef1` |
-| `VORATH_WORLD_RELIGIONS_FIELD_GUIDE.md` | `C:\Users\andre\Desktop\NORTHSTAR_COMMAND_CENTER\02_RESEARCH_DOSSIERS\VORATH_WORLD_RELIGIONS_FIELD_GUIDE.md` | VERIFIED | `5.5 KB` | `304d5a68597b9ace` |
-| `PROFESSOR_JIANG_PREDICTIVE_HISTORY_AND_GAME_THEORY_DOSSIER.md` | `C:\Users\andre\Desktop\NORTHSTAR_COMMAND_CENTER\02_RESEARCH_DOSSIERS\PROFESSOR_JIANG_PREDICTIVE_HISTORY_AND_GAME_THEORY_DOSSIER.md` | VERIFIED | `17.3 KB` | `753c1dc1d5a73702` |
-| `OPTIMAL_HUMAN_RHYTHM_CHRONOBIOLOGY.md` | `C:\Users\andre\Desktop\NORTHSTAR_COMMAND_CENTER\02_RESEARCH_DOSSIERS\OPTIMAL_HUMAN_RHYTHM_CHRONOBIOLOGY.md` | VERIFIED | `18.8 KB` | `1ca627689cf4bf07` |
+| `comprehensive_anthropological_history_of_religion.md` | `companion_artifacts/comprehensive_anthropological_history_of_religion.md` | VERIFIED | `26.9 KB` | `65c06689a9bbf92b` |
+| `trans_ethnic_world_religions_comparative_study.md` | `companion_artifacts/trans_ethnic_world_religions_comparative_study.md` | VERIFIED | `21.9 KB` | `75199f39945b6768` |
+| `VORATH_WORLD_RELIGIONS_FIELD_GUIDE.md` | `companion_artifacts/VORATH_WORLD_RELIGIONS_FIELD_GUIDE.md` | VERIFIED | `5.3 KB` | `7ffe67e2fbd2fc61` |
+| `PROFESSOR_JIANG_PREDICTIVE_HISTORY_AND_GAME_THEORY_DOSSIER.md` | `companion_artifacts/PROFESSOR_JIANG_PREDICTIVE_HISTORY_AND_GAME_THEORY_DOSSIER.md` | VERIFIED | `17.3 KB` | `9e569f53967dd380` |
+| `OPTIMAL_HUMAN_RHYTHM_CHRONOBIOLOGY.md` | `companion_artifacts/OPTIMAL_HUMAN_RHYTHM_CHRONOBIOLOGY.md` | VERIFIED | `18.8 KB` | `1ca627689cf4bf07` |
 
 ---
 
@@ -57,7 +57,7 @@ This five-part humanities working-paper series examines the evolutionary anthrop
 
 1. **Zenodo (CERN) Deposit (`https://zenodo.org/uploads/new`)**:
    - Upload the primary manuscript PDF/Markdown and companion verification files listed in Section 3.
-   - Upload or paste metadata from [`.zenodo.json`](file:///F:/NORTHSTAR_OS/Projects/NSP_PUBLICATION_AND_PEER_REVIEW_HUB/peer_review_packages/08_comparative_religion_and_humanities_series/.zenodo.json) and [`CITATION.cff`](file:///F:/NORTHSTAR_OS/Projects/NSP_PUBLICATION_AND_PEER_REVIEW_HUB/peer_review_packages/08_comparative_religion_and_humanities_series/CITATION.cff).
+   - Upload or paste metadata from `.zenodo.json` and `CITATION.cff`.
    - Reserve a permanent **DataCite DOI** (`10.5281/zenodo.*`) and publish once Andrew signs off on the applicable gate.
 2. **OSF Preprints / Domain Archive (`https://osf.io/preprints`)**:
    - Select the domain archive (**SocArXiv / PhilArchive**, **SSRN (Social Science Research Network)**, **Zenodo (Humanities & Social Sciences)**), attach the Zenodo DOI, and paste the Structured Abstract and Keywords from Section 1.
